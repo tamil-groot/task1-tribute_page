@@ -1,0 +1,45 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f4f4f4;
+        font-family: Arial, sans-serif;
+
+}
+.top{
+    background-color: blue;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 4px;
+}
+.part1{
+    margin: 1rem;
+    height: 340px;
+    background-color: white;
+    padding: 20px;
+    color: rgb(117, 114, 117);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.part2{
+    background-color: white;
+    padding: 10px;
+    margin: 1rem;
+    color: rgb(117, 114, 117);
+    height: 140 px;
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+.achive{
+    margin: 1rem 1rem 1rem 2rem;
+}
+.footer{
+    background-color: blue;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding:1rem;
+}
